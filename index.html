@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Ditar</title>
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="stylesheet" href="src/css/styles.css"/>
+        <link rel="stylesheet" href="src/css/animations.css"/>
+        <link rel="stylesheet" href="src/css/dialog.css"/>
+        <link rel="stylesheet" href="src/css/burger-menu.css"/>
+    </head>
+    <body>
+        <section id="start"></section>
+        <div class="backdrop" id="backdrop" data-open="false"></div>
+
+        <div class="navdock" id="navdock" data-open="false">
+            <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+            <div class="icon" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </div>
+            </button>
+
+            <nav class="menu" id="menu">
+            <h4>Menu</h4>
+            <a href="#start">Start</a>
+            <a href="#about">About me</a>
+            <a href="#projects">Projects</a>
+            <a href="#contacts">Contacts</a>
+            </nav>
+        </div>
+        
+        <div class='portfolio-start'>
+            <div class='portfolio-profile'>
+                <h1>Ditar</h1>
+                <p id="port_speciality"></p>
+                <h5 id="port_desc"></h5>
+                <p id="port_by" style='font-size: 0.65vw;'></p>
+                <div class="langs">
+                    <img id="btn-ru" src="src/imgs/ru.svg" />
+                    <img id="btn-en" src="src/imgs/usa.svg" />
+                </div>
+            </div>
+        </div>
+        <section id="about"></section>
+        <div class='about-container'>
+            <div class='about'>
+                <h2 id="about_title"></h2>
+                <canvas class='black-line'></canvas>
+                <h3 id="about_content"></h3>
+            </div>
+        </div>
+        <section id="projects"></section>
+        <div class='container-projects'>
+            <div class='projects'>
+                <h2 id="projects_title">My projects</h2>
+                <canvas class='black-line'></canvas>
+                <div class='projects-container'></div>
+            </div>
+        </div>
+        <section id="contacts"></section>
+        <div class='contacts-container'>
+            <div class='contacts'>
+                <h2 id="contacts_title"></h2>
+                <canvas class='black-line'></canvas>
+                <div class='split'>
+                    <div class='contacts-info'>
+                        <canvas class='thin-black-line'></canvas>
+                        <span><a href='https://t.me/Hellp_546' style='text-decoration: none; color:#000000'><i class='bx bxl-telegram' style='color:#000000' ></i></i> @Hellp_546</a></span>
+                        <span><i class='bx bx-envelope' style='color:#000000' ></i> kontorevr@gmail.com</span>
+                        <span><a href='https://t.me/Ditar12' style='text-decoration: none; color:#000000'><i class='bx bx-navigation' style='color:#000000' ></i> @Ditar12</a></span>
+                        <canvas class='thin-black-line'></canvas>
+                    </div>
+                    <div class='info'>
+                        <h3 id="contacts_info"></h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <dialog class="img-dialog">
+            <div class="img-dialog-inner">
+                <button class="img-dialog-close" type="button">×</button>
+                <div class='img-dialog-container'>
+                    <div class="img-dialog-content">
+                        <button class="prev" type="button">‹</button>
+
+                        <img class="viewer" alt="" draggable="false">
+
+                        <button class="next" type="button">›</button>
+                    </div>
+                </div>
+            </div>
+        </dialog>
+
+        <script src='src/js/burger-menu.js' defer></script>
+        <script src="src/js/locales.js" defer></script>
+        <script src='src/js/script.js' defer></script>
+    </body>
+</html>
